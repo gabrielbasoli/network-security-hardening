@@ -41,6 +41,8 @@ The laboratory consists of one router, one Layer 2 switch and two end devices co
 - PC0: Authorized administrative workstation.
 - PC1: Standard user workstation.
 
+![Network Security Topology](network-topology.png)
+
 ## IP Addressing Table
 
 | Device | Interface | IP Address | Subnet Mask | Default Gateway |
