@@ -209,6 +209,58 @@ These concepts provide a foundation for future studies involving network monitor
 - `Lab03_Network_Security_Hardening.pkt` — Cisco Packet Tracer laboratory.
 - `README.md` — Technical project documentation.
 
+## Technical Evidence
+
+The following screenshots document the security configuration, remote access validation and packet analysis performed in Cisco Packet Tracer.
+
+### 1. Access Control List (ACL)
+
+Command: `show access-lists`
+
+Standard ACL 10 restricts remote administrative access to the authorized workstation (192.168.10.10).
+
+![ACL Configuration](evidence/acl-configuration.png)
+
+### 2. Authorized SSH Access
+
+PC0 successfully establishes an authenticated SSH session with the router.
+
+![SSH Access Permitted](evidence/ssh-access-permitted.png)
+
+### 3. Unauthorized SSH Access
+
+PC1 is denied remote administrative access while maintaining basic network connectivity.
+
+![SSH Access Denied](evidence/ssh-access-denied.png)
+
+### 4. Telnet Access Restriction
+
+Telnet access is disabled on the VTY lines, preventing administrative sessions through an insecure remote access protocol.
+
+![Telnet Access Denied](evidence/telnet-access-denied.png)
+
+### 5. SSH Version Verification
+
+Command: `show ip ssh`
+
+The router is configured to operate using SSH version 2.0.
+
+![SSH Version Status](evidence/ssh-version-status.png)
+
+### 6. VTY Security Configuration
+
+The VTY lines enforce local authentication, SSH-only access and source IP restrictions through ACL 10.
+
+![VTY Security Configuration](evidence/vty-security-configuration.png)
+
+### 7. Encrypted SSH Packet Analysis
+
+Packet inspection demonstrates TCP port 22 communication and the representation of encrypted SSH application data in Cisco Packet Tracer.
+
+![SSH Encrypted PDU](evidence/ssh-encrypted-pdu.png)
+
+This analysis demonstrates the importance of encrypted remote administration and restricted management access in network security.
+
 ## Project Status
 
 - Network topology configured.
